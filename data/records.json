@@ -1,0 +1,17 @@
+[
+  {
+    "record_id": "animal-red-fox",
+    "title": "Red fox",
+    "content": "Size: 35–50 cm at the shoulder, 45–90 cm body length. Weight: 3–14 kg. Lifespan: typically 2–5 years in the wild, longer in captivity. Habitat: forests, grasslands, and urban areas. Diet: omnivorous, including small mammals, insects, and fruit."
+  },
+  {
+    "record_id": "animal-african-elephant",
+    "title": "African bush elephant",
+    "content": "Size: about 2.4–4 m at the shoulder. Weight: roughly 2,000–6,000 kg. Lifespan: around 60–70 years. Habitat: savannas and woodlands of sub-Saharan Africa. Diet: herbivorous, mainly grasses, leaves, bark, and fruit."
+  },
+  {
+    "record_id": "animal-axolotl",
+    "title": "Axolotl",
+    "content": "Size: usually 15–30 cm long. Weight: commonly 60–200 g. Lifespan: about 10–15 years in captivity. Habitat: freshwater lakes and canals in the Mexico City area. Diet: carnivorous, eating worms, insect larvae, and small aquatic animals."
+  }
+]

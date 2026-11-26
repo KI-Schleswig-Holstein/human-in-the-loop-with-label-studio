@@ -1,0 +1,27 @@
+<View>
+  <Text name="instructions" value="Human-in-the-loop demo: annotate data and let an LLM incorporate your feedback into revised records." />
+  <Header value="Record review" />
+  <View>
+    <Header value="$title" size="2" />
+    <Text name="record_content" value="$content" />
+    <Labels name="inline_comment_region" toName="record_content">
+      <Label value="Inline comment" />
+    </Labels>
+    <TextArea
+      name="inline_comment"
+      toName="record_content"
+      perRegion="true"
+      rows="2"
+      placeholder="Add a comment to the selected text"
+    />
+    <Header value="Previously submitted feedback" size="4" />
+    <Text name="review_feedback" value="$review_feedback" />
+  </View>
+  <Header value="Leave a comment for the next revision" size="4" />
+  <TextArea
+    name="review_comment"
+    toName="record_content"
+    rows="4"
+    placeholder="What should be clarified or improved in the next revision?"
+  />
+</View>

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "label-studio-feedback-loop-demo"
+version = "1.0.0"
+description = "A local, generic human-feedback loop using Label Studio and an OpenAI-compatible API."
+requires-python = ">=3.10"
+dependencies = ["python-dotenv>=1.0,<2"]
+
+[project.scripts]
+label-studio-feedback-loop = "labelstudio_feedback_loop.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
